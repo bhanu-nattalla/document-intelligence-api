@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+tmp/
+data/input/**
+data/processed/**
+data/output/**
+!data/**/
+!data/**/.gitkeep
